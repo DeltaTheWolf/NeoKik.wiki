@@ -6,7 +6,8 @@
 * values/colors.xml
 
 # v0.2
-### Fixed typing text color, fab background color, ...
+### Fixed typing text color, fab background & text color, ...
 * layout/media_bar_inner_view.xml
 * layout-v17/media_bar_inner_view.xml
 * values/colors.xml
+* values/styles.xml
